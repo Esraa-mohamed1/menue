@@ -1,0 +1,7 @@
+{
+  "name": "Leszest Cafe eCommerce Dashboard",
+  "description": "A comprehensive eCommerce dashboard and storefront inspired by modern cafe management systems, featuring RTL support, product CRUD, order tracking, and a built-in cart system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
